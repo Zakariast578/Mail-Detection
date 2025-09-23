@@ -1,6 +1,6 @@
 Message,Logistic_Regression,Random_Forest,Naive_Bayes
 "Asc Eng Message-ka wuu fiican yahay, mahadsanid!",Ham,Ham,Ham
-"Congratulations! You've won a free Courses on IA and ML for Omer Tood and Sharfu diin, claim now.",Spam,Spam,Spam
+"Congratulations! You've won a free Courses on IA and ML for Omer Tood and Sharfu diin, claim now.",Spam,Ham,Ham
 Free entry in 2 a weekly competition!,Ham,Ham,Spam
 I will meet you at the cafe tomorrow,Ham,Ham,Ham
-"Congratulations, you won a free ticket to Bahamas! Click here.",Ham,Ham,Spam
+"Congratulations, you won a free ticket to Bahamas! Click here.",Ham,Ham,Ham

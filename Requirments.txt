@@ -1,4 +1,6 @@
-pandas
-numpy
+fastapi
+uvicorn[standard]
 scikit-learn
-
+pandas
+joblib
+python-multipart
