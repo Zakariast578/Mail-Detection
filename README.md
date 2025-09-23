@@ -2,7 +2,7 @@
 # Mail Spam Detection Web App
 
 <p align="center">
-  <img src="./mail-spam-web.png" alt="Mail Spam Detection Web" width="700" />
+  <img src="./Screenshot/mail-spam-web.png" alt="Mail Spam Detection Web" width="700" />
 </p>
 
 **Mail Spam Detection** is a premium full-stack web application for instant, privacy-friendly email spam detection. It features a modern React frontend and a robust FastAPI backend powered by multiple machine learning models.
@@ -134,7 +134,7 @@ Upload a CSV file for batch predictions. Returns a CSV with predictions from all
 ## 🖼️ App Preview
 
 <p align="center">
-  <img src="./mail-spam-web.png" alt="Mail Spam Detection Web Screenshot" width="700" />
+  <img src="./Screenshot/spam-detection.png" alt="Mail Spam Detection Web Screenshot" width="700" />
 </p>
 
 ---
